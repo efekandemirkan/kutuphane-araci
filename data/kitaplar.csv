@@ -1,0 +1,9 @@
+kitap_id,baslik,yazar,stok
+K01,Tutunamayanlar,Oğuz Atay,3
+K02,Kürk Mantolu Madonna,Sabahattin Ali,4
+K03,Saatleri Ayarlama Enstitüsü,Ahmet Hamdi Tanpınar,2
+K04,İnce Memed,Yaşar Kemal,5
+K05,Suç ve Ceza,Fyodor Dostoyevski,3
+K06,Python ile Programlama,Ahmet Yıldız,6
+K07,Hatalı Stok Kitabı,Bilinmiyor,uc
+K08,,Yazarsız Bozuk Kayıt,2

@@ -1,0 +1,24 @@
+# Python önbellek ve derleme dosyaları
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Test önbelleği ve kapsam raporları
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Sanal ortamlar
+.venv/
+venv/
+env/
+
+# IDE ve işletim sistemi dosyaları
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Çalışma sırasında üretilen geçici raporlar
+rapor.json
+*.tmp
