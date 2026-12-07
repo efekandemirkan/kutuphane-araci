@@ -108,10 +108,3 @@ kutuphane-araci/
   - **Değişiklik ve Neden**: Para hesabında `float` kullanımı ikili kayan nokta yuvarlama hatalarına yol açabildiği ve ders standardı her yerde `Decimal` zorunlu kıldığı için bu öneriyi reddettim. `ceza_hesapla` fonksiyonunda `Decimal` dışında bir tip gelirse açıkça `TypeError` fırlatacak koruma ekledim ve JSON raporunda parasal değerleri kesinliğini korumak için iki ondalıklı metin (`"65.00"`) olarak yazdım.
 
 ---
-
-## 6. GitHub'a Yükleme Adımları
-
-```bash
-git remote add origin https://github.com/<kullanici>/kutuphane-araci.git
-git push -u origin main
-```
